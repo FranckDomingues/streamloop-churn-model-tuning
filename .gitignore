@@ -1,13 +1,4 @@
-# Python
 __pycache__/
-*.py[cod]
-
-# Virtual environments
 .venv/
-venv/
-
-# Environment variables
-.env
-
-# OS / editor
+.ipynb_checkpoints/
 .DS_Store
